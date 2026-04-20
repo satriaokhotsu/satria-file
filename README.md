@@ -1,0 +1,2 @@
+# satria-file
+untuk belajar
